@@ -10,4 +10,3 @@ arabic-reshaper>=3.0.0
 python-bidi>=0.4.2
 uharfbuzz>=0.37.0
 freetype-py>=2.4.0
-gTTS>=2.5.0
