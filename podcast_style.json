@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY POLISH",
+ "language": "Polish",
+ "native_label": "POLSKI",
+ "level": "A2",
+ "speaking": "mówi",
+ "listening": "słucha",
+ "host1": "PIOTR",
+ "host2": "ANNA",
+ "site": "velocitypolish.com",
+ "accent": [
+  255,
+  170,
+  190
+ ],
+ "accent2": [
+  225,
+  60,
+  90
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "pl"
+}
